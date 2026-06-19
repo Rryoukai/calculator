@@ -1,0 +1,17 @@
+/* This styles the HTML elements from your separate file */
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #0556ac;
+    color: rgb(240, 18, 18);
+    border: 2px solid #0556ac;
+    border-radius: 5px;
+    cursor: pointer;
+}

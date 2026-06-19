@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-inputs">
+        <input type="number" id="value1" placeholder="First number">
+        
+        <!-- 4 Separate Operation Buttons -->
+        <div class="operations">
+            <button type="button" class="op-btn" data-op="+">+</button>
+            <button type="button" class="op-btn" data-op="-">-</button>
+            <button type="button" class="op-btn" data-op="*">*</button>
+            <button type="button" class="op-btn" data-op="/">/</button>
+        </div>
+
+        <input type="number" id="value2" placeholder="Second number">
+        <button type="button" id="calculateButton">Calculate</button>
+    </div>
+    
+    <!-- Shows which operator is currently active -->
+    <div id="selectedOperation">Selected: None</div>
+    <div id="result">Result: </div>
+
+    <script src="script.js"></script>
+</body>
